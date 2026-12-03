@@ -16,4 +16,12 @@ def login(email):
     return "User not found"
 
 
-print(login("alia@gmail.com"))
+# print(login("alia@gmail.com"))
+
+
+ravi =len("ravi@gmail.com") 
+tom = len("tom@yahoo.com")
+
+print(ravi % 10)
+
+# print(hash("Ali") % 8 )
